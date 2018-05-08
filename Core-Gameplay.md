@@ -27,5 +27,10 @@
                         - Point based once you get down you respawn after a couple of seconds
                         - Last man standing game mode has a timer(Win by either being last robo alive or by having most health when time runs out)
                         - 90 Second Timer
+                        -After win victory screen pop up (Shows four menus on bottom, Shows big winner and other 3 celebrating, reference smash bros win screen)
+                               -Another pop up (Rematch/Customize/Quit) 
+                               -If player selects customization then everyone is brought to customization screen but all options are saved so players can just mash A to start
+                                -Rematch drops into same arena and resets all stats
+        
 
 
