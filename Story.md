@@ -1,5 +1,5 @@
 # Main Story
-In the year 20X2, man has a new best friend. Robots.
+In the year 20X2, man has a new best friend. Combots.
    - Kind of like medabots - Roughly 3 feet tall
    - Personality is kept in a little chip
    - chip can be swapped out into different bodies depending on the situation
