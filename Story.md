@@ -1,5 +1,5 @@
 - Main Story
-   - Kind of like medabots
+   - Kind of like medabots - Roughly 3 feet tall
    - Personality is kept in a little chip
    - chip can be swapped out into different bodies depending on the situation
                 -Lore wise if robot gets destroyed, you can take core out put it into a different body
