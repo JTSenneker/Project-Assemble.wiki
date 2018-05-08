@@ -6,7 +6,7 @@
  
 
 
-   -Story beats
+   - Story beats
               - AI personality in a shell
               - You never take a robots personality but you get the looser's parts
               - Shady underground fights involve getting a looser's AI as part of winning
