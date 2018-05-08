@@ -1,6 +1,8 @@
 When a player takes a percentage of their health in damage(in a certain period of time) they get knocked down, have invincibility on get up and a couple of seconds afterwords(In order to put space or punish an enemy)
 
 
+Robots weight determines movement speed - Each part has a weight property 
+
 - Arms
         Firing unloads all projectiles all once but when firing you enter a slide(Get ice physics) state and can no longer control your character.
       Generating projectiles 
@@ -22,11 +24,17 @@ When a player takes a percentage of their health in damage(in a certain period o
                - Swords(Based on bullet location relative to player, we would have to flag animations, player either reflects which bounces back with speed and damage bonus, or they cut the bullet in half, player has hack and slash combo of 3, sword has a knock back)
 
 
-- Legs
+- Legs 
+     - Help with movement speed
+     - Average gives you two mid range dashes
+     - Fastest set of legs gives you mid air short dang dashes x3
+     - Slowest set gives you one long dash but you can not change direction while dashing
+    
 
 
 
 - Bodies
+         -Should effect how much health, defense, and biggest factor in weight
 
 
 
