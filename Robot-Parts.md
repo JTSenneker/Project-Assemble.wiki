@@ -45,7 +45,7 @@ Robots weight determines movement speed - Each part has a weight property
                - The player constantly builds meter and then they are able to unleash a super attack
  
               --Sword personalty (Gives you dashing slash)
-              -- Captain America personality (Gives you throw able shield that ricochets)
+              -- Captain America personality (Gives you throwable shield that ricochets)
               --Bomber man personality(Gives you a larger bomb)
 
 
