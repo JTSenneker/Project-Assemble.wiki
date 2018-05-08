@@ -1,1 +1,4 @@
---- Main Story --
+- Main Story
+   - Kind of like medabots
+   - Personality is kept in a little chip
+   - chip can be swapped out into different bodies to allow different abilities
