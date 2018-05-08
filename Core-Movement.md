@@ -1,4 +1,0 @@
-- Running
-- Jumping
-- Gliding/Air Dash
-- Ground Dash(restricted to certain parts
