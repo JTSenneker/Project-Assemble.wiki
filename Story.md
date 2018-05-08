@@ -1,4 +1,5 @@
-- Main Story
+# Main Story
+
    - Kind of like medabots - Roughly 3 feet tall
    - Personality is kept in a little chip
    - chip can be swapped out into different bodies depending on the situation
