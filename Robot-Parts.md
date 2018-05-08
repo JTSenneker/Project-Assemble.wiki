@@ -35,6 +35,8 @@ Robots weight determines movement speed - Each part has a weight property
 
 - Bodies
          -Should effect how much health, defense, and biggest factor in weight
+         -Stage hazards are effected by a players weight
+         
 
 
 
