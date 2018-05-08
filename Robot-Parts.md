@@ -1,10 +1,10 @@
--Arms
+- Arms
 
 
 
 
--Legs
+- Legs
 
 
 
--Bodies
+- Bodies
