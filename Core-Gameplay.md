@@ -19,5 +19,13 @@
             - For quick Match
             - Four character silhouettes, swapping out parts for each robot, character customization screen
                          - Player presses A to join and assigns them to one, two, three, or four respectively
-                         -  Opens up small version of customizing UI(Reference Mario cart customization screen)
+                         -  Opens up small version of customizing UI(Reference Mario cart customization screen) constantly  
+                                  see robo tourn-around
+                         - Once every one is ready press start 
+                        - Stage Select?
+                        - Timer starts if the timer runs out whoever has the most health wins
+                        - Point based once you get down you respawn after a couple of seconds
+                        - Last man standing game mode has a timer(Win by either being last robo alive or by having most health when time runs out)
+                        - 90 Second Timer
+
 
