@@ -2,7 +2,7 @@
 - Jumping
 - Gliding/Air Dash
 - Ground Dash(restricted to certain parts
-
+- Recoil?
 
 - Arena match
   - Top down esque/Birds eye view of stage
